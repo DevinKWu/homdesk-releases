@@ -1,0 +1,4 @@
+{
+  "signed": "{\"version\":\"0.3.0\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.3.0/homdesk-host-0.3.0.exe\",\"sha256\":\"44e34b85f19e0cfe6e39817d8c91bc09c9d677d59efb3ab16043a919946cba09\",\"size\":17923072,\"notes\":\"多螢幕切換與「全部螢幕」、把視窗移到其他螢幕、設定畫面的「關於」，以及自動更新（只安裝 HomDesk 簽章的版本）。\"}",
+  "signature": "wfNK4bQfCMvHWkhsKbBOc4g8JY6vqnrmqaLWAhfywIUQH9Fu8yxeAifTUcJp6eDAA9kAs3T2Qd5/WZjqVAyZAA=="
+}

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>下載 HomDesk</title>
+<meta name="description" content="HomDesk：自架的 Windows 遠端桌面，用手機、平板或電腦的瀏覽器操作家裡的電腦。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='64' y2='64' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%235f8bff'/%3E%3Cstop offset='1' stop-color='%233348d8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Cpath d='M29.4 11.9a4 4 0 0 1 5.2 0l15.6 13.3a4 4 0 0 1 1.4 3V47a4 4 0 0 1-4 4H16.4a4 4 0 0 1-4-4V28.2a4 4 0 0 1 1.4-3z' fill='%23fff'/%3E%3Crect x='19' y='28' width='26' height='16' rx='2.5' fill='url(%23g)'/%3E%3Cpath d='M29 31.5v9.2l2.4-2.3 1.8 3.8 1.9-.9-1.8-3.7h3.4z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f6f7fb; --surface: #ffffff; --surface-2: #eef1f8; --text: #171a22; --muted: #5d6475;
+    --border: #e0e4ee; --accent: #3f5ff0; --accent-2: #3348d8; --accent-text: #ffffff;
+    --warn-bg: #fff5e0; --warn-border: #f1d08a; --shadow: 0 1px 2px rgba(20, 24, 40, .06), 0 8px 24px rgba(20, 24, 40, .06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1117; --surface: #171a22; --surface-2: #1e222c; --text: #e8eaf0; --muted: #9aa1b2;
+      --border: #272c38; --accent: #6b8cff; --accent-2: #5f7dff; --accent-text: #0b0e16;
+      --warn-bg: #2a2416; --warn-border: #5e4b1f; --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6;
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+  a { color: var(--accent); }
+  code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .9em; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; color: var(--text); text-decoration: none; }
+  .brand svg { width: 34px; height: 34px; }
+  .lang { background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 99px;
+    padding: 6px 14px; font: inherit; font-size: 14px; cursor: pointer; }
+  .lang:hover { border-color: var(--accent); }
+  .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: center; padding: 28px 0 40px; }
+  .hero h1 { font-size: clamp(30px, 4.6vw, 46px); line-height: 1.2; margin: 0 0 14px; letter-spacing: -.01em; }
+  .hero p.lead { font-size: 18px; color: var(--muted); margin: 0 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px; box-shadow: var(--shadow); }
+  .dl .version { font-size: 14px; color: var(--muted); margin: 0 0 4px; }
+  .dl .version b { color: var(--text); font-size: 26px; display: block; line-height: 1.3; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; text-decoration: none;
+    font-weight: 600; font-size: 17px; padding: 14px 18px; border-radius: 12px; margin: 16px 0 12px; }
+  .btn:hover { filter: brightness(1.07); }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+  .meta { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; font-size: 14px; margin: 0; }
+  .meta dt { color: var(--muted); }
+  .meta dd { margin: 0; overflow-wrap: anywhere; }
+  .hash { display: flex; gap: 8px; align-items: flex-start; }
+  .hash code { overflow-wrap: anywhere; word-break: break-all; }
+  .copy { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); border-radius: 8px;
+    font: inherit; font-size: 12px; padding: 2px 8px; cursor: pointer; flex: none; }
+  .notes { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; font-size: 14px; margin: 14px 0 0; white-space: pre-wrap; }
+  .small { font-size: 14px; color: var(--muted); }
+  section { padding: 28px 0; }
+  h2 { font-size: 24px; margin: 0 0 18px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .feature h3 { margin: 10px 0 6px; font-size: 17px; }
+  .feature p { margin: 0; color: var(--muted); font-size: 15px; }
+  .icon { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center;
+    background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }
+  .icon svg { width: 22px; height: 22px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  ol.steps { margin: 0; padding-left: 0; list-style: none; counter-reset: s; }
+  ol.steps li { counter-increment: s; position: relative; padding: 0 0 14px 42px; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent); color: var(--accent-text); display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+  ul.plain { margin: 0; padding-left: 1.2em; }
+  ul.plain li { margin-bottom: 6px; }
+  .note { background: var(--warn-bg); border: 1px solid var(--warn-border); border-radius: 12px; padding: 14px 16px; font-size: 15px; }
+  pre { background: var(--surface-2); border-radius: 10px; padding: 12px 14px; overflow-x: auto; font-size: 13px; margin: 10px 0 0; }
+  footer { padding: 30px 0 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--border); margin-top: 20px; }
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; gap: 22px; padding-top: 8px; }
+    .grid { grid-template-columns: 1fr; }
+    .two { grid-template-columns: 1fr; }
+    .hero p.lead { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5f8bff"/><stop offset="1" stop-color="#3348d8"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#g)"/><path d="M29.4 11.9a4 4 0 0 1 5.2 0l15.6 13.3a4 4 0 0 1 1.4 3V47a4 4 0 0 1-4 4H16.4a4 4 0 0 1-4-4V28.2a4 4 0 0 1 1.4-3z" fill="#fff"/><rect x="19" y="28" width="26" height="16" rx="2.5" fill="url(#g)"/><path d="M29 31.5v9.2l2.4-2.3 1.8 3.8 1.9-.9-1.8-3.7h3.4z" fill="#fff"/></svg>
+      HomDesk
+    </a>
+    <button class="lang" id="lang" type="button" aria-label="Switch to English">English</button>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1 data-en="Use your home PC from anywhere in the house">用手機、平板或筆電，操作家裡的電腦</h1>
+      <p class="lead" data-en="HomDesk is a self-hosted remote desktop for your own Windows PC. Install it once; then open the address it shows in any modern browser — no app to install on the viewing device.">HomDesk 是自架的 Windows 遠端桌面。在電腦上安裝一次，之後用任何新版瀏覽器打開它顯示的網址就能操作，觀看的裝置不必安裝 App。</p>
+      <p class="small" data-en="Your screen and input go straight between your devices on your own network; nothing passes through a cloud service.">畫面和操作直接在你自己的網路裡傳送，不經過任何雲端服務。</p>
+    </div>
+
+    <div class="card dl" aria-live="polite">
+      <p class="version"><span data-en="Latest version">最新版本</span><b id="version">–</b></p>
+      <a class="btn" id="download" href="https://github.com/DevinKWu/homdesk-releases/releases/latest">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+        <span id="download-text" data-en="Download for Windows">下載 Windows 版</span>
+      </a>
+      <dl class="meta" id="meta" hidden>
+        <dt data-en="Size">大小</dt><dd id="size"></dd>
+        <dt>SHA-256</dt><dd class="hash"><code id="sha"></code><button class="copy" id="copy" type="button" data-en="Copy">複製</button></dd>
+      </dl>
+      <p class="notes" id="notes" hidden></p>
+      <p class="small" id="fallback" hidden data-en="Could not read the latest version; the button opens the list of releases.">無法讀取最新版本資訊，按鈕會開啟所有版本的列表。</p>
+      <p class="small"><a href="https://github.com/DevinKWu/homdesk-releases/releases" data-en="All versions">所有版本</a></p>
+    </div>
+  </div>
+
+  <section>
+    <h2 data-en="What it does">功能</h2>
+    <div class="grid">
+      <div class="card feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="9" height="7" rx="1.5"/><rect x="13" y="4" width="9" height="7" rx="1.5"/><rect x="7" y="14" width="10" height="7" rx="1.5"/></svg></div>
+        <h3 data-en="Every screen">每個螢幕都看得到</h3>
+        <p data-en="Switch screens, open each in its own tab, or see all of them at once and move windows between them.">切換螢幕、每個分頁各看一個螢幕，或一次看到全部螢幕，把視窗移到另一個螢幕。</p>
+      </div>
+      <div class="card feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+        <h3 data-en="Low latency">低延遲</h3>
+        <p data-en="H.264 with the PC's hardware encoder over WebRTC; the picture adapts to your Wi-Fi.">用電腦的硬體編碼器產生 H.264，透過 WebRTC 傳送，畫質會依 Wi-Fi 狀況自動調整。</p>
+      </div>
+      <div class="card feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3 data-en="Paired devices only">只有配對過的裝置能連</h3>
+        <p data-en="One-time pairing codes, optional passkeys (fingerprint, Face ID, Windows Hello), and a notice on the PC while someone is connected.">一次性配對碼、可選用 passkey（指紋、Face ID、Windows Hello），有人連線時電腦上會顯示提示。</p>
+      </div>
+      <div class="card feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M12 18v-6M9 15l3 3 3-3"/></svg></div>
+        <h3 data-en="Files, clipboard and sound">檔案、剪貼簿和聲音</h3>
+        <p data-en="Send files both ways, copy and paste text, and hear the PC's sound.">雙向傳送檔案、複製貼上文字，也能聽到電腦的聲音。</p>
+      </div>
+      <div class="card feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h3 data-en="Lock screen and UAC">鎖定畫面和 UAC 也能操作</h3>
+        <p data-en="Runs as a Windows service, so you can sign in and answer administrator prompts remotely.">以 Windows 服務執行，可以遠端登入，也能回應系統管理員權限的提示。</p>
+      </div>
+      <div class="card feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div>
+        <h3 data-en="Signed updates">簽章過的自動更新</h3>
+        <p data-en="Check for updates in Settings › About; only versions signed with HomDesk's key are installed.">在設定的「關於」檢查更新，只會安裝用 HomDesk 金鑰簽章的版本。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="two">
+    <div class="card">
+      <h2 data-en="Install">安裝步驟</h2>
+      <ol class="steps">
+        <li data-en="Download the exe above on the Windows PC you want to use remotely.">在要被操作的 Windows 電腦上下載上面的 exe。</li>
+        <li data-en="Open it and choose Install, then allow the administrator prompt. If Windows SmartScreen warns you, choose More info › Run anyway.">打開它並選「安裝」，再允許系統管理員權限的提示。如果出現 Windows SmartScreen 警告，請按「其他資訊」→「仍要執行」。</li>
+        <li data-en="Open HomDesk from the Start menu: the settings screen shows the address to connect to and creates a pairing code.">從開始功能表打開 HomDesk：設定畫面會顯示連線網址，並可產生配對碼。</li>
+        <li data-en="On your phone, tablet or laptop, open that address in the browser and enter the pairing code.">在手機、平板或筆電的瀏覽器打開那個網址，輸入配對碼。</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h2 data-en="Requirements">系統需求</h2>
+      <ul class="plain">
+        <li data-en="The PC: Windows 10 (version 2004 or later) or Windows 11, 64-bit.">被操作的電腦：Windows 10（2004 版以後）或 Windows 11，64 位元。</li>
+        <li data-en="The viewing device: a recent Chrome, Edge, Safari or Firefox on a phone, tablet or computer.">觀看的裝置：手機、平板或電腦上的新版 Chrome、Edge、Safari 或 Firefox。</li>
+        <li data-en="Both on the same network (home Wi-Fi), or connected through a VPN.">兩邊在同一個網路（例如家裡的 Wi-Fi），或透過 VPN 連線。</li>
+      </ul>
+      <div class="note" style="margin-top:14px">
+        <b data-en="Connecting from outside">從外面連線</b><br>
+        <span data-en="HomDesk is made for your own network. To connect from elsewhere, bring your own VPN, such as Tailscale. Never open its port to the internet.">HomDesk 是為自己的網路設計的。要從外面連，請自備 VPN（例如 Tailscale），不要把它的連接埠開放到網際網路。</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h2 data-en="Updates and checking the download">更新和檢查下載的檔案</h2>
+      <p data-en="Once installed, HomDesk updates itself: open Settings › About and choose Check for updates (or turn on the daily check). An update is installed only if it is signed with HomDesk's key and the file matches the signed size and SHA-256.">安裝後 HomDesk 可以自己更新：打開設定的「關於」按「檢查更新」，或開啟「每天自動檢查更新」。只有用 HomDesk 金鑰簽章、而且檔案大小和 SHA-256 都和簽章內容一致的版本才會安裝。</p>
+      <p data-en="To check a download by hand, compare its SHA-256 with the one shown above:">想自己檢查下載的檔案，可以把它的 SHA-256 和上面顯示的比對：</p>
+      <pre><code id="cmd">Get-FileHash $env:USERPROFILE\Downloads\homdesk-host-*.exe -Algorithm SHA256</code></pre>
+    </div>
+  </section>
+
+  <footer>
+    HomDesk · <a href="https://github.com/DevinKWu/homdesk-releases/releases" data-en="Releases">發佈版本</a>
+  </footer>
+</div>
+
+<script>
+(() => {
+  // Language: Traditional Chinese by default; English when chosen, or when
+  // the browser prefers it and nothing was chosen yet.
+  const KEY = 'homdesk.lang';
+  const zh = new Map();
+  const nodes = [...document.querySelectorAll('[data-en]')];
+  for (const el of nodes) zh.set(el, el.textContent);
+  const saved = localStorage.getItem(KEY);
+  let lang = saved || (/^zh/i.test(navigator.language) ? 'zh-TW' : 'en');
+  let latest = null;
+
+  const t = (en, zhText) => (lang === 'en' ? en : zhText);
+  function apply() {
+    document.documentElement.lang = lang;
+    for (const el of nodes) el.textContent = lang === 'en' ? el.dataset.en : zh.get(el);
+    const btn = document.getElementById('lang');
+    btn.textContent = lang === 'en' ? '中文' : 'English';
+    btn.setAttribute('aria-label', lang === 'en' ? '切換成中文' : 'Switch to English');
+    document.title = t('Download HomDesk', '下載 HomDesk');
+    if (latest) {
+      document.getElementById('download-text').textContent =
+        t(`Download HomDesk ${latest.version} for Windows`, `下載 HomDesk ${latest.version}（Windows）`);
+    }
+  }
+  document.getElementById('lang').addEventListener('click', () => {
+    lang = lang === 'en' ? 'zh-TW' : 'en';
+    localStorage.setItem(KEY, lang);
+    apply();
+  });
+  apply();
+
+  const mb = (n) => `${(n / 1048576).toFixed(1)} MB`;
+  fetch('latest.json', { cache: 'no-store' })
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
+    .then((env) => {
+      const m = JSON.parse(env.signed);
+      if (!/^https:\/\//.test(m.url)) throw new Error('bad url');
+      latest = m;
+      document.getElementById('version').textContent = m.version;
+      document.getElementById('download').href = m.url;
+      document.getElementById('size').textContent = mb(m.size);
+      document.getElementById('sha').textContent = m.sha256;
+      document.getElementById('cmd').textContent =
+        `Get-FileHash $env:USERPROFILE\\Downloads\\${m.url.split('/').pop()} -Algorithm SHA256`;
+      document.getElementById('meta').hidden = false;
+      if (m.notes) {
+        const notes = document.getElementById('notes');
+        notes.textContent = m.notes;
+        notes.hidden = false;
+      }
+      apply();
+    })
+    .catch(() => {
+      document.getElementById('fallback').hidden = false;
+    });
+
+  document.getElementById('copy').addEventListener('click', async (e) => {
+    const text = document.getElementById('sha').textContent;
+    try {
+      await navigator.clipboard.writeText(text);
+      e.target.textContent = t('Copied', '已複製');
+      setTimeout(() => apply(), 1500);
+    } catch {
+      getSelection().selectAllChildren(document.getElementById('sha'));
+    }
+  });
+})();
+</script>
+</body>
+</html>
