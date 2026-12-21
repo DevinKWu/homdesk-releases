@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.3.1\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.3.1/homdesk-host-0.3.1.exe\",\"sha256\":\"1d37a340c6f8244fa2da6e282c52a3e38704f056b1b63c6331ed6c33226aa339\",\"size\":17883648,\"notes\":\"「關於」改為連到公開網頁的網站和開源授權頁；不再顯示更新來源和開源元件清單。\"}",
-  "signature": "J/zGbAeZMqNU7tEsx6jqix+00QQHcFrI1YybWMeY4UI41ZYWzwHlBhRNxi1h6R/FKXMFTP6VTUb6UWQDyl3XCw=="
+  "signed": "{\"version\":\"0.4.0\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.0/homdesk-host-0.4.0.exe\",\"sha256\":\"d201c0e5c2d38845f3244fecedff0bda5e16c0a01e901164d14194600ed42242\",\"size\":17920000,\"notes\":\"連線詢問改成「一律允許／只允許這次／拒絕」，一分鐘內沒有回答會自動拒絕；設定畫面顯示區網位址。\"}",
+  "signature": "zukpE6bPhDCcNXWyzN060ox5Nl8mDHhW2woAumiundvjDhI5mK6IBzICJ4tR7Sno9PL4MQ0Xc7fQ5ffN+auEAA=="
 }
