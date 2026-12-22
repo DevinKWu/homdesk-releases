@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.4.1\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.1/homdesk-host_0.4.1-linux_amd64.deb\",\"sha256\":\"948b0812fd79aa58eb4155d989c5cb99d8783cbd767fcb91e6ac4b6f592136fb\",\"size\":6116688,\"notes\":\"安裝檔變小（Windows、Android）；修正捲動時畫面變模糊的問題。沒有新功能。\"}",
-  "signature": "1s4hiMVmh8o99Pr8OKHdXf+QltgXEQkCF7g23JaiKrJuQ+0c6MVTTF0RVz2hrioj7C1PSweiUHWTbipdOqRWBw=="
+  "signed": "{\"version\":\"0.4.2\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.2/homdesk-host_0.4.2-linux_amd64.deb\",\"sha256\":\"3465e9a39e5137ec46beceee3c3b6da61be2fe36fa3f95796b118e794901a928\",\"size\":6116252,\"notes\":\"Android：畫面長寬會跟著手機旋轉，旋轉後也能正常拖曳連線紅點。Windows 和 Linux 沒有功能變動。\"}",
+  "signature": "i5ZKo/p9B2ELV5n5X8u3jpw/fjdBV/xxGQC2aG10qdhjWOtGr5+/uZiiUsSQzMDftmGVoUcVsmoVoenf+AJkDA=="
 }
