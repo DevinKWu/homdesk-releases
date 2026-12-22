@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.4.0\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.0/homdesk-android-0.4.0.apk\",\"sha256\":\"e273c5aa33944de417f73ce2c1cc6ecfe2c1406c6eae48642460fd447fb27c9a\",\"size\":37345457,\"notes\":\"0.4.0 預覽版：連線詢問改成「一律允許／只允許這次／拒絕」，一分鐘內沒有回答會自動拒絕。\"}",
-  "signature": "vawF3LVdVaF3hjxWvRQKKKI47K6IH8DVbFd/LjExpsjxRV+nq8Zo/6e8C2JwbvQTaMiW3zfw3NboV8eDPE9MDg=="
+  "signed": "{\"version\":\"0.4.1\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.1/homdesk-android-0.4.1.apk\",\"sha256\":\"67d6fd17e5eccd87e2384008cda74ec3df5e0d6e49500f1c3871aeca0961800f\",\"size\":12978146,\"notes\":\"安裝檔變小（Windows、Android）；修正捲動時畫面變模糊的問題。沒有新功能。\"}",
+  "signature": "LtaQT3mM++zCwr+mtUvB2oF8RD747vs0LIadRUN1MkR1AgQKE48McI6XS36eaB0xdxzZ/nSJqrgag8/fXE89BQ=="
 }

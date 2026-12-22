@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.4.0\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.0/homdesk-host-0.4.0.exe\",\"sha256\":\"d201c0e5c2d38845f3244fecedff0bda5e16c0a01e901164d14194600ed42242\",\"size\":17920000,\"notes\":\"連線詢問改成「一律允許／只允許這次／拒絕」，一分鐘內沒有回答會自動拒絕；設定畫面顯示區網位址。\"}",
-  "signature": "zukpE6bPhDCcNXWyzN060ox5Nl8mDHhW2woAumiundvjDhI5mK6IBzICJ4tR7Sno9PL4MQ0Xc7fQ5ffN+auEAA=="
+  "signed": "{\"version\":\"0.4.1\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.1/homdesk-host-0.4.1.exe\",\"sha256\":\"b87b8c74f3dc122631831339a7fd9d0453af87fb9bfb8ec94186a534138f4a5a\",\"size\":14467584,\"notes\":\"安裝檔變小（Windows、Android）；修正捲動時畫面變模糊的問題。沒有新功能。\"}",
+  "signature": "cWwCwTj4Uw2GpkOi9W3ab91LERZDw4e12GHUOkZsCyw1RhTvpuriAUP/gVjFBRX/c1hSc2ziSgFGC5ub7SW5AA=="
 }

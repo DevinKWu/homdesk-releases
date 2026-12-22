@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.4.0\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.0/homdesk-host_0.4.0-linux_amd64.deb\",\"sha256\":\"6c928dd8c87d4a94c9435985a682daa93abb3b24e763f888ebb533f5085574b4\",\"size\":7046848,\"notes\":\"0.4.0 預覽版：連線詢問改成「一律允許／只允許這次／拒絕」，一分鐘內沒有回答會自動拒絕。\"}",
-  "signature": "cPuQhTidJQH11fq0TFYH25a9e51oBroIqT/152BF1eCTgylquFKQCDH9cnd+V62iMWNUJfUJtt7AFP4XeYX0Ag=="
+  "signed": "{\"version\":\"0.4.1\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.1/homdesk-host_0.4.1-linux_amd64.deb\",\"sha256\":\"948b0812fd79aa58eb4155d989c5cb99d8783cbd767fcb91e6ac4b6f592136fb\",\"size\":6116688,\"notes\":\"安裝檔變小（Windows、Android）；修正捲動時畫面變模糊的問題。沒有新功能。\"}",
+  "signature": "1s4hiMVmh8o99Pr8OKHdXf+QltgXEQkCF7g23JaiKrJuQ+0c6MVTTF0RVz2hrioj7C1PSweiUHWTbipdOqRWBw=="
 }
