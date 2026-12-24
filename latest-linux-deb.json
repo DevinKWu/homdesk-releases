@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.4.2\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.2/homdesk-host_0.4.2-linux_amd64.deb\",\"sha256\":\"3465e9a39e5137ec46beceee3c3b6da61be2fe36fa3f95796b118e794901a928\",\"size\":6116252,\"notes\":\"Android：畫面長寬會跟著手機旋轉，旋轉後也能正常拖曳連線紅點。Windows 和 Linux 沒有功能變動。\"}",
-  "signature": "i5ZKo/p9B2ELV5n5X8u3jpw/fjdBV/xxGQC2aG10qdhjWOtGr5+/uZiiUsSQzMDftmGVoUcVsmoVoenf+AJkDA=="
+  "signed": "{\"version\":\"0.4.3\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.3/homdesk-host_0.4.3-linux_amd64.deb\",\"sha256\":\"92474ce8a273322d6b9649c5ec90cfb5a0de97b9787624b0de6e4f6150fcc114\",\"size\":6093768,\"notes\":\"Windows：點擊反應更快、捲動穩定 60 fps、處理器用量大減，並支援最高 120 fps 和 HEVC。Windows、Linux：畫面停下後很快變清楚。Android 沒有功能變動。\"}",
+  "signature": "HCb2TSrdxB6/gdhHWBYKsODBi+HlUN+lws0X72EE7WE8gZZAMXEgmrtFQMw4AUbuAaCkRvTNnM6VkkwKE0RLDw=="
 }
