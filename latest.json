@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.4.3\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.4.3/homdesk-host-0.4.3.exe\",\"sha256\":\"919e2de826c1b8b30f59ef7f15ce35852078ccc445ab90bd6c3166556b7e72d0\",\"size\":14527488,\"notes\":\"Windows：點擊反應更快、捲動穩定 60 fps、處理器用量大減，並支援最高 120 fps 和 HEVC。Windows、Linux：畫面停下後很快變清楚。Android 沒有功能變動。\"}",
-  "signature": "vpmS61A9lBepQiIBUlYt497U7VSV6+H8+Ped3F5wp+9eLMS+HFl3hcf8Qb8a/ngU9Ojomx1EgzEYs7FMAzATDQ=="
+  "signed": "{\"version\":\"0.5.0\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.5.0/homdesk-host-0.5.0.exe\",\"sha256\":\"7a76faf07600f9e411e1ebbf32660bdd42fe54e7938679314c581abf055dd01c\",\"size\":31218688,\"notes\":\"Windows：可從手機解鎖電腦（預設關閉），設定改用自己的視窗，沒有硬體編碼時反應更快。各系統：長時間連線不再一直吃記憶體，網路掉包時捲動更順。\"}",
+  "signature": "xFrfMt4yRv+XqU6O5KGWq22vQLSsTlwHFp+L+ortenS12hJuAnYNR6SBWtBx+N8N3ZoXH3Qf9sTX4PeTZ03zCA=="
 }
