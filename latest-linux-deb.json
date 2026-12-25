@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.5.0\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.5.0/homdesk-host_0.5.0-linux_amd64.deb\",\"sha256\":\"d079336bdb54543fbb489d1b68c82827703603203437a22ec5faf38917f575fb\",\"size\":6139588,\"notes\":\"Windows：可從手機解鎖電腦（預設關閉），設定改用自己的視窗，沒有硬體編碼時反應更快。各系統：長時間連線不再一直吃記憶體，網路掉包時捲動更順。\"}",
-  "signature": "kle6R6sivB9K2CiSQzdMMBIeHCL06Yf+XyGosAdeyiUFipPqVQ1vrIy1fsxeML128XZq00nKYRbTZCJQQaE/DA=="
+  "signed": "{\"version\":\"0.5.1\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.5.1/homdesk-host_0.5.1-linux_amd64.deb\",\"sha256\":\"32ec1678d26aaf24119bf932f3f0b374ecf8a1eadb6ec14c2f7bce812e3f3ac4\",\"size\":6142744,\"notes\":\"只有修正：較慢的網路上，捲動時畫面不再落後那麼多；行動網路延遲忽高忽低時，畫質不再無故變差。\"}",
+  "signature": "1O8KHZm4szQlwLou8qXVrF/SqgOncfAhx6g5/wa8DFf3Lu9Kb/jtJX64hFIQb1GrQF/ba4SYxpANenWgRmDiDQ=="
 }
