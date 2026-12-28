@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.5.1\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.5.1/homdesk-android-0.5.1.apk\",\"sha256\":\"27f54f43ec5c4bc82c180e607ad7c5c4b7ec09f81ea1c3f2deda86ab63354c81\",\"size\":13157234,\"notes\":\"只有修正：較慢的網路上，捲動時畫面不再落後那麼多；行動網路延遲忽高忽低時，畫質不再無故變差。\"}",
-  "signature": "W7F14o/NL0LMMP0m5Nhdk5MlJNcOtTMINYpdPXrYMjAIKuhFtJcEdki5JADs/i0RGXazIvgDIaLs4eUSgZ3fCg=="
+  "signed": "{\"version\":\"0.6.0\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.6.0/homdesk-android-0.6.0.apk\",\"sha256\":\"889d9b5f11b4334f613fa770bedf9914a9f7bd957f3af212f563f3402531bf85\",\"size\":13143530,\"notes\":\"解鎖電腦用的 Windows 密碼改存在用來解鎖的裝置上（用 passkey 加密），電腦不再保存；更新後請在每台裝置重新儲存一次。電腦鎖定時 passkey 驗證會自己跳出來；鎖定畫面在等臉部或指紋、或螢幕是暗的時候也能解鎖。另有 Windows 編碼器和滑鼠移動的修正。從電腦上的瀏覽器解鎖、長時間連線、設定視窗和 Android 新版，這一版還沒有在實機上試過。\"}",
+  "signature": "tBAOv85J9/BGvEcZZ9RPcusa7KZa8In1aDDMf0XfULp3U5KoIg981c0FYvQgBK6r5E+JkthxE7sVZGlwgzEuCg=="
 }

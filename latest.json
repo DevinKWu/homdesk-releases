@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.5.1\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.5.1/homdesk-host-0.5.1.exe\",\"sha256\":\"67b96680fc85ed1de7b932ae57cb0483368daebc23c9799bf6510c71ca7b828e\",\"size\":31232512,\"notes\":\"只有修正：較慢的網路上，捲動時畫面不再落後那麼多；行動網路延遲忽高忽低時，畫質不再無故變差。\"}",
-  "signature": "Ti5WKMLcy3XRz/eRM8UiGaNyBWje5Lnrcc5/PjUnpdA3WE/dbUUyx6N3CY1Usa9oyMt2SPoa5Buv+dBXqXUIDw=="
+  "signed": "{\"version\":\"0.6.0\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.6.0/homdesk-host-0.6.0.exe\",\"sha256\":\"532772e298d43a75118dec032018141dd33b7d6883d6bf29428053c23799cfc2\",\"size\":31005184,\"notes\":\"解鎖電腦用的 Windows 密碼改存在用來解鎖的裝置上（用 passkey 加密），電腦不再保存；更新後請在每台裝置重新儲存一次。電腦鎖定時 passkey 驗證會自己跳出來；鎖定畫面在等臉部或指紋、或螢幕是暗的時候也能解鎖。另有 Windows 編碼器和滑鼠移動的修正。從電腦上的瀏覽器解鎖、長時間連線、設定視窗和 Android 新版，這一版還沒有在實機上試過。\"}",
+  "signature": "k1x+TohaY2V3fy5/9dLFtfBXd1GnWxEMP0TgVyla8+lD/DpDxdiZMg0lkVpQ7CjXopqZDOSJP/tIcdwc2inYBw=="
 }
