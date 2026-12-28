@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.6.1\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.6.1/homdesk-host_0.6.1-linux_amd64.deb\",\"sha256\":\"d51c6a23f3cead348b400a3820111f1d4bc94f38ad540a65afea540a2691c112\",\"size\":6147028,\"notes\":\"只有一項修正，只影響 Windows：開啟 HomDesk、安裝或更新時不再閃出黑色的終端機視窗。直接開啟新版程式時試過；安裝和更新的過程，以及安裝後從開始功能表開啟，還沒有試過。Android 和 Linux 的安裝檔除了版本號，內容和 0.6.0 相同。\"}",
-  "signature": "XADokohxlp/im6+MsKh4vsx2b2QYp12Z2t+HJhoHuLzYjvhsnu7a7LCiduZjt9aUo2KwgCeZEJtDWwVeXCQ5Cg=="
+  "signed": "{\"version\":\"0.6.2\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.6.2/homdesk-host_0.6.2-linux_amd64.deb\",\"sha256\":\"52e299977783c6cb5537ebd3954e7496212d59efac98ecd0b306feeb176a30b1\",\"size\":6163628,\"notes\":\"Windows：安裝成服務時，隱私畫面會蓋住開始功能表和工作列；隱私畫面開著時，最後一台裝置離開後會先鎖定電腦（預設開啟，可在主機設定關閉），使用前請確認自己能登入；隱私畫面多一種試驗性的「關閉螢幕輸出」方式，需要另外安裝虛擬螢幕驅動。所有系統：畫面停住時，檢視端會自己要求主機重新開始，不行就重新連線。還沒確認的部分：隱私畫面蓋住開始功能表還沒有人在螢幕前親眼確認；鎖定只實際發生過「連線斷掉 30 秒後鎖定」一種情況；「關閉螢幕輸出」沒有實際執行過；0.6.1 上畫面停住的原因還沒有找到，也沒有重現。Android 和 Linux 的安裝檔沒有在實機上試過。\"}",
+  "signature": "bZWet9hJm1W+kyExxpf9uQt+bL0v5PO1ZK7KMyf7Bzcm0sIIIBaCbNmL83m1yLSz1rz7iGaLH92G30d3PWzzCw=="
 }
