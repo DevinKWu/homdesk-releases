@@ -1,4 +1,4 @@
 {
-  "signed": "{\"version\":\"0.6.0\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.6.0/homdesk-android-0.6.0.apk\",\"sha256\":\"889d9b5f11b4334f613fa770bedf9914a9f7bd957f3af212f563f3402531bf85\",\"size\":13143530,\"notes\":\"解鎖電腦用的 Windows 密碼改存在用來解鎖的裝置上（用 passkey 加密），電腦不再保存；更新後請在每台裝置重新儲存一次。電腦鎖定時 passkey 驗證會自己跳出來；鎖定畫面在等臉部或指紋、或螢幕是暗的時候也能解鎖。另有 Windows 編碼器和滑鼠移動的修正。從電腦上的瀏覽器解鎖、長時間連線、設定視窗和 Android 新版，這一版還沒有在實機上試過。\"}",
-  "signature": "tBAOv85J9/BGvEcZZ9RPcusa7KZa8In1aDDMf0XfULp3U5KoIg981c0FYvQgBK6r5E+JkthxE7sVZGlwgzEuCg=="
+  "signed": "{\"version\":\"0.6.1\",\"url\":\"https://github.com/DevinKWu/homdesk-releases/releases/download/v0.6.1/homdesk-android-0.6.1.apk\",\"sha256\":\"4b9826124aa47b438ea03ec00d7b79ff082c4f7b23d8f6943a5f3cb13885614c\",\"size\":13143514,\"notes\":\"只有一項修正，只影響 Windows：開啟 HomDesk、安裝或更新時不再閃出黑色的終端機視窗。直接開啟新版程式時試過；安裝和更新的過程，以及安裝後從開始功能表開啟，還沒有試過。Android 和 Linux 的安裝檔除了版本號，內容和 0.6.0 相同。\"}",
+  "signature": "Hy5JeHeHB/6AUG6W2ofEAwHU+KqFJhHXfB7JVYuBaT+uNSqLUoo5XGuJOuYFL0b63Unb7Os5k5s24ANafaW7DQ=="
 }
